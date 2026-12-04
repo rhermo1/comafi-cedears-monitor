@@ -244,6 +244,9 @@
     "19/06/26 | SHPWQ | INFORMACIÓN RELEVANTE - SHAPEWAYS HOLDINGS INC (SHPWQ)- Cod. CDV 8599– ISIN AR0693614809 -19-06-2026 |  | "
   ],
   "https://www.comafi.com.ar/custodiaglobal/dividendos.aspx": [
+    "03/12/26 | MSFT | ANUNCIO DE DIVIDENDO MSFT |  | ",
+    "03/12/26 | PLD | ANUNCIO DE DIVIDENDO PLD |  | ",
+    "03/12/26 | VZ | ANUNCIO DE DIVIDENDO VZ |  | ",
     "02/12/26 | ASR | ANUNCIO DE DIVIDENDO ASR |  | ",
     "02/12/26 | DE | ANUNCIO DE DIVIDENDO DE |  | ",
     "02/12/26 | MA | ANUNCIO DE DIVIDENDO MA |  | ",
@@ -360,12 +363,13 @@
     "29/10/26 | VST | ANUNCIO DE DIVIDENDO VST |  | ",
     "28/10/26 | AMGN | ANUNCIO DE DIVIDENDO AMGN |  | ",
     "28/10/26 | BKR | ANUNCIO DE DIVIDENDO BKR |  | ",
-    "28/10/26 | GSK | ANUNCIO DE DIVIDENDO GSK |  | ",
-    "28/10/26 | PAC | ANUNCIO DE DIVIDENDO PAC |  | ",
-    "28/10/26 | SKHY | ANUNCIO DE DIVIDENDO SKHY |  | ",
-    "28/10/26 | V | ANUNCIO DE DIVIDENDO V |  | "
+    "28/10/26 | GSK | ANUNCIO DE DIVIDENDO GSK |  | "
   ],
   "https://www.comafi.com.ar/custodiaglobal/pagos.aspx": [
+    "03/12/26 | DEO | AVISO DE PAGO DEO |  | ",
+    "03/12/26 | KGC | AVISO DE PAGO KGC |  | ",
+    "03/12/26 | TJX | AVISO DE PAGO TJX |  | ",
+    "03/12/26 | TS | AVISO DE PAGO TS |  | ",
     "02/12/26 | PBR | AVISO DE PAGO PBR |  | ",
     "02/12/26 | PCAR | AVISO DE PAGO PCAR |  | ",
     "01/12/26 | BG | AVISO DE PAGO BG |  | ",
@@ -481,10 +485,6 @@
     "30/09/26 | PAGS | AVISO DE PAGO PAGS |  | ",
     "30/09/26 | PEP | AVISO DE PAGO PEP |  | ",
     "30/09/26 | PLD | AVISO DE PAGO PLD |  | ",
-    "30/09/26 | ROST | AVISO DE PAGO ROST |  | ",
-    "30/09/26 | TRV | AVISO DE PAGO TRV |  | ",
-    "30/09/26 | UNP | AVISO DE PAGO UNP |  | ",
-    "30/09/26 | VIG | AVISO DE PAGO VIG |  | ",
-    "30/09/26 | VST | AVISO DE PAGO VST |  | "
+    "30/09/26 | ROST | AVISO DE PAGO ROST |  | "
   ]
 }
