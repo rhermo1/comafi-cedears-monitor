@@ -244,6 +244,15 @@
     "19/06/26 | SHPWQ | INFORMACIÓN RELEVANTE - SHAPEWAYS HOLDINGS INC (SHPWQ)- Cod. CDV 8599– ISIN AR0693614809 -19-06-2026 |  | "
   ],
   "https://www.comafi.com.ar/custodiaglobal/dividendos.aspx": [
+    "04/12/26 | AXP | ANUNCIO DE DIVIDENDO AXP |  | ",
+    "04/12/26 | CRM | ANUNCIO DE DIVIDENDO CRM |  | ",
+    "04/12/26 | CX | ANUNCIO DE DIVIDENDO CX |  | ",
+    "04/12/26 | ECL | ANUNCIO DE DIVIDENDO ECL |  | ",
+    "04/12/26 | MDT | ANUNCIO DE DIVIDENDO MDT |  | ",
+    "04/12/26 | META | ANUNCIO DE DIVIDENDO META |  | ",
+    "04/12/26 | SONY | ANUNCIO DE DIVIDENDO SONY |  | ",
+    "04/12/26 | SUZ | ANUNCIO DE DIVIDENDO SUZ |  | ",
+    "04/12/26 | TMUS | ANUNCIO DE DIVIDENDO TMUS |  | ",
     "03/12/26 | MSFT | ANUNCIO DE DIVIDENDO MSFT |  | ",
     "03/12/26 | PLD | ANUNCIO DE DIVIDENDO PLD |  | ",
     "03/12/26 | VZ | ANUNCIO DE DIVIDENDO VZ |  | ",
@@ -354,18 +363,14 @@
     "29/10/26 | GOOGL | ANUNCIO DE DIVIDENDO GOOGL |  | ",
     "29/10/26 | HSY | ANUNCIO DE DIVIDENDO HSY |  | ",
     "29/10/26 | IFF | ANUNCIO DE DIVIDENDO IFF |  | ",
-    "29/10/26 | KGC | ANUNCIO DE DIVIDENDO KGC |  | ",
-    "29/10/26 | PBI | ANUNCIO DE DIVIDENDO PBI |  | ",
-    "29/10/26 | RTX | ANUNCIO DE DIVIDENDO RTX |  | ",
-    "29/10/26 | SHEL | ANUNCIO DE DIVIDENDO SHEL |  | ",
-    "29/10/26 | TTE | ANUNCIO DE DIVIDENDO TTE |  | ",
-    "29/10/26 | UL | ANUNCIO DE DIVIDENDO UL |  | ",
-    "29/10/26 | VST | ANUNCIO DE DIVIDENDO VST |  | ",
-    "28/10/26 | AMGN | ANUNCIO DE DIVIDENDO AMGN |  | ",
-    "28/10/26 | BKR | ANUNCIO DE DIVIDENDO BKR |  | ",
-    "28/10/26 | GSK | ANUNCIO DE DIVIDENDO GSK |  | "
+    "29/10/26 | KGC | ANUNCIO DE DIVIDENDO KGC |  | "
   ],
   "https://www.comafi.com.ar/custodiaglobal/pagos.aspx": [
+    "04/12/26 |  | AVISO DE PAGO CEG |  | ",
+    "04/12/26 | COST | AVISO DE PAGO COST |  | ",
+    "04/12/26 | HON | AVISO DE PAGO HON |  | ",
+    "04/12/26 | KB | AVISO DE PAGO KB |  | ",
+    "04/12/26 | SHW | AVISO DE PAGO SHW |  | ",
     "03/12/26 | DEO | AVISO DE PAGO DEO |  | ",
     "03/12/26 | KGC | AVISO DE PAGO KGC |  | ",
     "03/12/26 | TJX | AVISO DE PAGO TJX |  | ",
@@ -480,11 +485,6 @@
     "30/09/26 | AVGO | AVISO DE PAGO AVGO |  | ",
     "30/09/26 | BBD | AVISO DE PAGO BBD |  | ",
     "30/09/26 | BBD | AVISO DE PAGO BBD- |  | ",
-    "30/09/26 | BKNG | AVISO DE PAGO BKNG |  | ",
-    "30/09/26 | CAAP | AVISO DE PAGO CAAP RECTIFICATIVO |  | ",
-    "30/09/26 | PAGS | AVISO DE PAGO PAGS |  | ",
-    "30/09/26 | PEP | AVISO DE PAGO PEP |  | ",
-    "30/09/26 | PLD | AVISO DE PAGO PLD |  | ",
-    "30/09/26 | ROST | AVISO DE PAGO ROST |  | "
+    "30/09/26 | BKNG | AVISO DE PAGO BKNG |  | "
   ]
 }
